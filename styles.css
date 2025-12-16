@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@font-face {
+    font-family: boldonse;
+    src: url(Boldonse-Regular.ttf);
+}
+:root{
+--font:boldonse;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    
+}
+
+body {
+    background-color: #f3f2f0cc  ;
+    color: #332c2c;
+    text-align: center;
+}
+
+/* .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+} */
+
+header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 0px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    background: rgba(25, 92, 135, 0.9);
+
+}
+h1{
+    color: aliceblue;
+}
+#date-time{
+    color: aliceblue;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+/* .container {
+    text-align: center;
+} */
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Hero Section (concerne la nav et hero) */
+#hero {
+    height: 110vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: url(image\ portfolio.jpg) center/cover no-repeat; */
+    padding-left: 0px;
+    padding-right: 0px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    background: rgba(25, 92, 135, 0.9);
+
+}
+#hero , p{
+    color: aliceblue;
+}
+
+#hero h2 {
+    font-size: 2.5rem;
+    color: aliceblue;
+
+   
+}
+#hero .container , h2{
+  margin-top: 15px;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+.container, p{
+    margin: 0;
+}
+
+#about2{
+  
+    background: rgba(25, 92, 135, 0.9);
+    color: white;
+    margin: 0px;
+    width: 100%;
+}
+.btn {
+    display: inline-block;
+    background: #00bcd4;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+/* partie a propos */
+
+#about, h2{
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    color:  #195c87;
+    text-align: start;
+    margin: 0px;
+    
+}
+#about, p{
+    color: #2a2a2a;
+}
+/* h2::before{
+    content: "";
+    width: 50px;
+    height: 3px;
+    background: #195c87;
+    position: absolute;
+    transform: translateY(40px) ;
+} */
+
+.disposition{
+    display: flex;
+    align-items: center;
+}
+.disposition p{
+margin-bottom: 40px;
+margin-top: 100px;
+}
+
+.photo{
+   margin-right: 100px;
+}
+
+.btn-telechargement{
+    display: inline-block;
+    background: #00bcd4;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+/*  */
+.btn:hover {
+    background: #008c9e;
+}
+ 
+/* conerce le parcours */
+.parcours{
+    display: flex;
+}
+
+
+/* Sections */
+section {
+    padding: 60px 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+
+}
+
+/* Portfolio */
+/* .grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+} */
+
+/* Contact */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Footer */
+footer {
+    background: black;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+/* concerne la partie compétence */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.skills-grid h3{
+    font-size: 0.75rem;
+}
+
+.skill {
+    text-align: center;
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 120px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.skill img {
+    width: 60px;
+    height: 60px;
+   
+}
+
+.skill p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #00bcd4;
+}
+
+.skill:hover {
+    transform: scale(1.1);
+}
+.maps{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Animation spécifique pour le texte dans les sections h2 */
+/* section h2 {
+    animation: bounceText 3s ease-in-out infinite;
+}
+
+@keyframes bounceText { */
+    /* 0% : C'est l'état initial de l'animation, au début. À 0%, l'élément est à sa position d'origine, donc il ne bouge pas : */
+    /* 0% {
+        transform: translateY(0);
+    } */
+    /* 50% : C'est l'état au milieu de l'animation, après 1,5 seconde (puisque l'animation dure 3 secondes au total). À 50%, l'élément se déplace vers le haut de 10px : */
+    /* 50% {
+        transform: translateY(-10px);
+    } */
+    /* Cela crée l'effet de "rebond", car l'élément se déplace vers le haut.
+
+100% : C'est l'état final de l'animation. À 100%, l'élément revient à sa position d'origine */
+    /* 100% {
+        transform: translateY(0);
+    }
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Espacement entre les sections */
+section {
+    padding: 60px 20px;
+}
+
+/* Section spécifique Contact */
+#contact {
+    padding: 60px 20px; /* Ajoute de l'espace intérieur */
+    margin-top: 80px; /* Ajoute un espace au-dessus de la section Contact */
+    background-color: #2a2a2a; /* Pour que le fond soit visible et clair */
+    border-radius: 10px;
+}
+
+/* Pour éviter que le formulaire soit trop collé aux bords */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #333; /* Ajoute un fond contrasté pour le formulaire */
+    border-radius: 10px;
+}
+
+/* Pour les champs du formulaire */
+input, textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Footer (ajoute un espacement en dessous de la section Contact) */
+footer {
+    background-color: #000;
+    padding: 20px 0;
+    margin-top: 40px; /* Ajoute un espacement entre la section de contact et le footer */
+}
+h3{
+    text-align: center;
+}
+.skill2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.skill2 h3{
+    font-size: 0.75rem;
+}
+/* ===== SECTION PROJETS ===== */
+#portfolio h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Conteneur flex */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Card projet */
+.project-card {
+    background-color: #2a2a2a;
+    color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Titre de la card */
+.project-card h3 {
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+/* Texte */
+.project-card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Effet hover */
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 188, 212, 0.4);
+}
+/* ===== PROJETS ===== */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #2a2a2a;
+    color: white;
+    width: 300px;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #00bcd4;
+    margin-bottom: 5px;
+}
+
+.project-date {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.project-tech {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.project-tech li {
+    background: #00bcd4;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #00bcd4;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.project-btn:hover {
+    background: #008c9e;
+}
+/* =========================
+   FAQ (portfolio)
+========================= */
+#faq {
+  padding: 60px 20px;
+}
+
+/* titre (cohérent avec ton style) */
+#faq h2 {
+  text-transform: uppercase;
+  color: #195c87;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* liste */
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  gap: 14px;
+}
+
+/* item */
+.faq-item {
+  background: #ffffff;
+  border: 1px solid rgba(25, 92, 135, 0.18);
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+/* summary = question */
+.faq-item summary {
+  cursor: pointer;
+  padding: 16px 18px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #195c87;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+/* supprime la flèche native */
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* icône + */
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.2rem;
+  line-height: 1;
+  color: #195c87;
+  border: 1px solid rgba(0, 188, 212, 0.45);
+  border-radius: 10px;
+  padding: 4px 10px;
+  background: rgba(0, 188, 212, 0.10);
+  transition: 0.2s ease;
+}
+
+/* état ouvert */
+.faq-item[open] summary::after {
+  content: "–";
+  background: rgba(0, 188, 212, 0.22);
+  border-color: rgba(0, 188, 212, 0.7);
+}
+
+/* contenu */
+.faq-content {
+  padding: 0 18px 16px;
+  color: #2a2a2a;
+}
+
+.faq-content p {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* accessibilité clavier */
+.faq-item summary:focus-visible {
+  outline: 2px solid rgba(0, 188, 212, 0.7);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
